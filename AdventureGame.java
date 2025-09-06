@@ -2,9 +2,6 @@ package Games;
 import java.util.Scanner;
 public class AdventureGame {
 	public static void main(String[] args) {
-		while(true) {
-			if(!playGame(choice))
-		}
 		int health =100;
 		int coin = 1000;
 		Scanner choice = new Scanner(System.in);
@@ -31,3 +28,4 @@ public class AdventureGame {
 	}
 
 }
+
